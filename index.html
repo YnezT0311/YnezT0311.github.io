@@ -8,10 +8,10 @@
     <meta property="og:image" content="files/favicon.png">
 	<meta property="og:url" content="https://www.comp.nus.edu.sg/~yaotong">
 	<meta name="twitter:card" content="summary_large_image">
-    <!-- <link rel="icon" type="image/png" sizes="32x32" href="files/favicon-32x32.png"> -->
-    <!-- <link rel="icon" type="image/png" sizes="16x16" href="files/favicon-16x16.png"> -->
-    <link rel="icon" type="image/png" href="files/favicon.png">
-    <link rel="apple-touch-icon" href="files/favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="files/yao_favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="files/yao_favicon-16x16.png">
+    <link rel="icon" type="image/png" href="files/yao_favicon.png">
+    <link rel="apple-touch-icon" href="files/yao_favicon.png">
     <link rel="manifest" href="files/site.webmanifest">
     <link rel="manifest" href="files/site.webmanifest">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
@@ -55,8 +55,8 @@
         I received my B.E. in Computer Science and Engineering from 
         The Chinese University of Hong Kong, Shenzhen, 
         where I was advised by Prof. 
-        <a href="https://sites.google.com/site/baoyuanwu2015/" target="_blank">Baoyuan Wu</a>. 
-        I also spent a summer working with Prof. <a href="https://mathias.lecuyer.me" target="_blank">Mathias Lécuyer</a> at the University of British Columbia during my undergraduate studies.
+        <a href="https://sites.google.com/site/baoyuanwu2015/" target="_blank">Baoyuan Wu</a>, who inspired my first steps into research. 
+        <!-- I also spent a summer working with Prof. <a href="https://mathias.lecuyer.me" target="_blank">Mathias Lécuyer</a> at the University of British Columbia during my undergraduate studies. -->
         </p>
 
       <p>
@@ -79,7 +79,7 @@
         </ul>
 
         <p>
-        More recently, I have become interested in agentic memory and personalization systems, particularly in how long-term memory and adaptive interaction introduce new failure modes, privacy risks, and auditing challenges.
+        I'm recently working on agent memory and personalization systems, particularly in how long-term memory and adaptive interaction introduce new failure modes, privacy risks, and auditing challenges.
         </p>
     </div>
   </div>
@@ -212,6 +212,7 @@
         "venue": "Preprints on arXiv",
         "year": 2026,
         "paper_html": "https://arxiv.org/abs/2602.05927",
+        "summary": "We show that even before training, randomly initialized Transformers consistently prefer certain output directions, tokens, and hidden-state dimensions, creating seed-specific biases that originate at initialization. We study the underlying mechanisms through empirical investigation and theoretical analysis, and further demonstrate the practical implications of these biases.",
         "topics": ["LLM Behaviors and Reliability"]
         },
         {
@@ -220,7 +221,9 @@
         "authors_html": "Yao Tong, Jiayuan Ye, Anastasia Borovykh, Reza Shokri.",
         "venue": "International Conference on Learning Representations (ICLR)",
         "year": 2026,
-        "paper_html": "https://openreview.net/forum?id=RnRHNEeqvI",
+        "paper_html": "https://arxiv.org/abs/2604.15306",
+        "code_html": "https://github.com/privacytrustlab/PathGeneralization",
+        "summary": "We use a controlled shortest-path environment to study LLM problem-solving generalization across two axes: transfer to unseen maps and scaling to longer paths. We find that training data largely sets the capability ceiling, while SFT, RL, and decoding mainly affect stability. Under the best data strategy, RL provides little additional gain over SFT, supporting a generation-verification gap hypothesis: when good generations can be reliably identified, the gains from RL largely disappear.",
         "topics": ["LLM Behaviors and Reliability"]
         },
         {
@@ -230,6 +233,8 @@
         "venue": "International Conference on Learning Representations (ICLR)",
         "year": 2026,
         "paper_html": "https://arxiv.org/abs/2509.26404",
+        "code_html": "https://github.com/YnezT0311/SeedPrints",
+        "summary": "Do LLMs have fingerprints that exist from birth, like human fingerprints? We find that existing LLM fingerprinting methods often fail during pretraining, missing the earliest stage of a model’s lifecycle. SeedPrints fills this gap by using seed-specific initialization signatures as persistent identifiers.",
         "topics": ["Copyright Protection"]
         },
         {
@@ -251,6 +256,7 @@
         "code_html": "https://github.com/weijun-l/guided-module-substitution",
         "video_html": "files/EMNLP2025_GMS.mp4",
         "slides_html": "files/EMNLP2025_GMS.pptx",
+        "summary": "Can we remove backdoors from NLP models without retraining? We introduce Guided Module Substitution, a training-free purification method that treats backdoored components as “deadwood” in a model, identifies suspicious modules, and replaces them with proxy modules.",
         "topics": ["LLM Behaviors and Reliability"]
         },
         {
@@ -263,6 +269,7 @@
         "code_html": "https://github.com/YnezT0311/project_dataset_usage_inference",
         "video_html": "https://iclr.cc/virtual/2025/session/31960",
         "slides_html": "files/ICLR2025_DUCI.pptx",
+        "summary": "Data usage auditing should ask not only whether a dataset was used, but how much of it was used. We introduce Dataset Usage Cardinality Inference (DUCI), which estimates the proportion of a target dataset used to train a model, supporting more fine-grained copyright and privacy auditing.",
         "topics": ["Copyright Protection"],
         "award_msg": "Oral Presentation (Top ~1.5% among submissions)"
         },
@@ -275,6 +282,7 @@
         "paper_html": "https://arxiv.org/abs/2401.04136v2",
         "code_html": "https://github.com/haonan3/ICML-2024-Oral-SilentBadDiffusion",
         "video_html": "https://icml.cc/virtual/2024/oral/35511",
+        "summary": "We reveal a counterintuitive risk in text-to-image diffusion models: stronger pretrained models can be easier to backdoor. Our attack uses stealthy poisoned data to induce copyrighted-content generation without changing the finetuning pipeline.",
         "topics": ["Copyright Protection"],
         "award_msg": "ICML Oral Presentation (Top ~2% among submissions); NeurIPS 2025 Workshop on Backdoors in Deep Learning Oral Presentation"
         },
@@ -285,6 +293,7 @@
         "venue": "Communications of the ACM (CACM)",
         "year": 2024,
         "paper_html": "https://arxiv.org/pdf/2306.12609",
+        "summary": "We study what it would take to make AI systems regulatable, using public-sector procurement requirements to map technical gaps, policy opportunities, and areas where interdisciplinary collaboration is needed.",
         "topics": ["LLM Behaviors and Reliability"],
         "note_msg": "Work conducted during Finale's visit to NUS as an outcome of the RRAI Workshop; middle authors order is alphabetical."
         }
@@ -329,7 +338,9 @@
     function itemHTML(p){
         const award = p.award_msg ? "<div class='award-msg'>" + escHTML(p.award_msg) + "</div>" : "";
         const note  = p.note_msg  ? "<div class='note-msg'>^ " + escHTML(p.note_msg) + "</div>" : "";
+        const summary = p.summary ? "<div class='pub-summary'>" + escHTML(p.summary) + "</div>" : "";
         const links = linksHTML(p);
+
         return (
         "<div class='publication row clearfix'>" +
             "<div class='row-text'>" +
@@ -338,7 +349,8 @@
             "<span class='italic'>" + p.venue + "</span>, " + p.year + ".<br/>" +
             award +
             note +
-            (links ? links : "") +
+            summary +
+            (links ? "<div class='pub-links'>" + links + "</div>" : "") +
             "</div>" +
         "</div>"
         );
@@ -534,6 +546,22 @@
     </div> -->
 
     <style>
+    .pub-summary {
+        margin: 7px 0 6px 0;
+        padding: 7px 10px;
+        background: #f8f9fb;
+        border: 1px solid #e3e7ef;
+        border-left: 3px solid #9bb6df;
+        border-radius: 7px;
+        color: #3f4652;
+        font-size: 0.80em;
+        line-height: 1.4;
+    }
+
+    .pub-links {
+        margin-top: 4px;
+    }
+
     .award-list {
         margin-top: 8px;
     }
