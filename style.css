@@ -39,7 +39,7 @@ h1, h2, h3, h4, h5, a, p, span, body, div {font-weight: normal; font-family: 'La
   height: 200px;
   margin-right: 12px;
   border-radius: 50%;
-  background-image: url(files/me.png);
+  background-image: url(files/me.webp);
   background-position: center;
   background-size: cover;
   border: 6px solid #fff;
